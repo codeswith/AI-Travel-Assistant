@@ -1,6 +1,15 @@
+
 # 🧭 TravelRAG
 
 ### AI-Powered Travel Assistant using RAG
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/AI-RAG-purple)
+![Vector DB](https://img.shields.io/badge/Vector%20DB-Qdrant-red)
+![Ollama](https://img.shields.io/badge/LLM-Ollama-black?logo=ollama)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+
+---
 
 
 **TravelRAG** is an AI-powered travel information system built with **Retrieval-Augmented Generation (RAG)**.
